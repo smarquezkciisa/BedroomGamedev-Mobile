@@ -1,0 +1,44 @@
+<ion-header [translucent]="true">
+  <ion-toolbar class="custom-header gradient-bg">
+    <ion-title class="title-primary">Iniciar Sesión</ion-title>
+  </ion-toolbar>
+</ion-header>
+
+<ion-content [fullscreen]="true">
+  <div class="ion-padding ion-text-center">
+    <ion-img src="assets/logo.png" alt="Bedroom Gamedev" style="width: 120px; height: 120px; margin: 2rem auto;"></ion-img>
+    <h1 class="title-primary">Bienvenido</h1>
+    <p class="text-muted">Ingresa tus credenciales para continuar</p>
+  </div>
+
+  <div class="form-container">
+    <form>
+      <ion-item class="form-item">
+        <ion-icon name="mail-outline" slot="start" color="primary"></ion-icon>
+        <ion-label position="stacked">Correo electrónico</ion-label>
+        <ion-input type="email" placeholder="ejemplo@correo.com" class="form-input"></ion-input>
+      </ion-item>
+
+      <ion-item class="form-item">
+        <ion-icon name="lock-closed-outline" slot="start" color="primary"></ion-icon>
+        <ion-label position="stacked">Contraseña</ion-label>
+        <ion-input type="password" placeholder="Ingresa tu contraseña" class="form-input"></ion-input>
+      </ion-item>
+
+      <ion-button expand="block" routerLink="/principal" color="primary" class="ion-margin-top" style="--color: #ffffff !important; font-weight: 600;">
+        <ion-icon name="log-in-outline" slot="start"></ion-icon>
+        Iniciar Sesión
+      </ion-button>
+
+      <div class="ion-text-center ion-margin-top">
+        <ion-button fill="clear" routerLink="/register" color="medium">
+          ¿No tienes cuenta? Regístrate
+        </ion-button>
+        <br>
+        <ion-button fill="clear" routerLink="/recover" color="medium">
+          ¿Olvidaste tu contraseña?
+        </ion-button>
+      </div>
+    </form>
+  </div>
+</ion-content>

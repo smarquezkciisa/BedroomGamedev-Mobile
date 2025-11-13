@@ -1,0 +1,42 @@
+<ion-header [translucent]="true">
+  <ion-toolbar>
+    <ion-title>Registro</ion-title>
+  </ion-toolbar>
+</ion-header>
+
+<ion-content [fullscreen]="true">
+  <div class="ion-padding">
+    <h2>Crear Cuenta</h2>
+    <p>Completa los siguientes datos para registrarte</p>
+  </div>
+
+  <form class="ion-padding">
+    <ion-item>
+      <ion-label position="stacked">Nombre completo</ion-label>
+      <ion-input type="text" placeholder="Ingresa tu nombre completo"></ion-input>
+    </ion-item>
+
+    <ion-item>
+      <ion-label position="stacked">Correo electrónico</ion-label>
+      <ion-input type="email" placeholder="ejemplo@correo.com"></ion-input>
+    </ion-item>
+
+    <ion-item>
+      <ion-label position="stacked">Contraseña</ion-label>
+      <ion-input type="password" placeholder="Crea una contraseña"></ion-input>
+    </ion-item>
+
+    <ion-item>
+      <ion-label position="stacked">Confirmar contraseña</ion-label>
+      <ion-input type="password" placeholder="Confirma tu contraseña"></ion-input>
+    </ion-item>
+
+    <ion-button expand="block" routerLink="/login" class="ion-margin-top">
+      Registrarse
+    </ion-button>
+
+    <div class="ion-text-center ion-margin-top">
+      <ion-button fill="clear" routerLink="/login">¿Ya tienes cuenta? Inicia sesión</ion-button>
+    </div>
+  </form>
+</ion-content>

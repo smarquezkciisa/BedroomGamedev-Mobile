@@ -1,0 +1,50 @@
+<div class="ion-page">
+  <ion-header [translucent]="true">
+    <ion-toolbar class="custom-header">
+      <ion-buttons slot="start">
+        <ion-menu-button color="primary"></ion-menu-button>
+      </ion-buttons>
+      <ion-title class="title-secondary">{{tituloActual}}</ion-title>
+    </ion-toolbar>
+  </ion-header>
+
+  <ion-content [fullscreen]="true">
+    <div class="custom-card">
+      <h2 class="title-primary">{{tituloActual}}</h2>
+      <p class="text-muted">{{getDescripcionPorTitulo(tituloActual)}}</p>
+    </div>
+
+    <div class="form-container">
+      <form>
+        <ion-item class="form-item">
+          <ion-icon name="text-outline" slot="start" color="primary"></ion-icon>
+          <ion-label position="stacked">Título</ion-label>
+          <ion-input type="text" placeholder="Ingresa el título" class="form-input"></ion-input>
+        </ion-item>
+
+        <ion-item class="form-item">
+          <ion-icon name="document-text-outline" slot="start" color="primary"></ion-icon>
+          <ion-label position="stacked">Descripción</ion-label>
+          <ion-input type="text" placeholder="Ingresa una descripción breve" class="form-input"></ion-input>
+        </ion-item>
+
+        <ion-item class="form-item">
+          <ion-icon name="create-outline" slot="start" color="primary"></ion-icon>
+          <ion-label position="stacked">Contenido</ion-label>
+          <ion-textarea placeholder="Escribe el contenido completo" rows="6" class="form-input"></ion-textarea>
+        </ion-item>
+
+        <ion-item class="form-item">
+          <ion-icon name="image-outline" slot="start" color="primary"></ion-icon>
+          <ion-label position="stacked">Imagen</ion-label>
+          <input type="file" accept="image/*" style="margin-top: 10px; color: var(--ion-text-color);">
+        </ion-item>
+
+        <ion-button expand="block" type="submit" color="primary" class="ion-margin-top" style="--color: #ffffff !important; font-weight: 600;">
+          <ion-icon name="share-outline" slot="start"></ion-icon>
+          Compartir
+        </ion-button>
+      </form>
+    </div>
+  </ion-content>
+</div>

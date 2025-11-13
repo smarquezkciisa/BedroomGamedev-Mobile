@@ -1,0 +1,27 @@
+<ion-header [translucent]="true">
+  <ion-toolbar>
+    <ion-title>Recuperar Contraseña</ion-title>
+  </ion-toolbar>
+</ion-header>
+
+<ion-content [fullscreen]="true">
+  <div class="ion-padding">
+    <h2>Recuperar Cuenta</h2>
+    <p>Ingresa tu correo electrónico y te enviaremos instrucciones para recuperar tu contraseña</p>
+  </div>
+
+  <form class="ion-padding">
+    <ion-item>
+      <ion-label position="stacked">Correo electrónico</ion-label>
+      <ion-input type="email" placeholder="ejemplo@correo.com"></ion-input>
+    </ion-item>
+
+    <ion-button expand="block" type="submit" class="ion-margin-top">
+      Enviar Instrucciones
+    </ion-button>
+
+    <div class="ion-text-center ion-margin-top">
+      <ion-button fill="clear" routerLink="/login">Volver al inicio de sesión</ion-button>
+    </div>
+  </form>
+</ion-content>
